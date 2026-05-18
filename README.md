@@ -1,64 +1,44 @@
-# 👋 Hey there, I'm Deepak R!
+# Hey there, I'm Deepak R!
 
-I'm a passionate **Software Engineer** who blends strong **Java/Python problem-solving skills** with hands-on experience building **AI/ML-backed applications** and **scalable full-stack web systems**.
-
----
-
-## 🚀 About Me
-
-- 💻 Ex-RPA & Backend Developer at **UiPath** where I built enterprise AI-powered email automation systems that processed **50K+ emails/month** with 90% classification accuracy.
-- 🧠 Currently diving deep into **LLMs, RAG systems, LangChain, and AI agents** through [DeepLearning.AI](https://learn.deeplearning.ai) — building hands-on projects while learning.
-- 🛠️ Full-stack web app developer using **React.js + FastAPI + MongoDB + TailwindCSS + Docker** for both freelance gigs and personal projects.
-- 📦 Actively working on containerization and cloud deployment using **Docker** and **AWS (learning via Udemy's Solution Architect Path)**.
-- 🧮 Strong foundations in **DSA and competitive programming** (Java & Python) — solving 5 problems daily to stay sharp.
-- 🔍 Practicing **system design** through HelloInterview — preparing for large-scale system challenges.
+Full-stack engineer who ships complete products — from architecture to deployment.
 
 ---
 
-## 🧰 Current Tech Stack
+## What I've Built
 
-**Languages:** Java, Python, JavaScript, C++  
-**Frontend:** React.js, Tailwind CSS, MaterialUI  
-**Backend:** FastAPI, REST APIs, Microservices  
-**Databases:** MongoDB, MySQL, PostgreSQL (learning)  
-**Cloud & DevOps:** Docker, AWS (learning), Git, CI/CD  
-**AI/ML:** LLMs, LangChain, Vector DBs, Prompt Engineering, CV Automation  
-**Tools:** GitHub, Netlify, Vercel, Cursor, Postman
+**[Zesto](https://github.com/rdeepak-711/zesto)** — Multi-tenant WhatsApp ordering SaaS. Businesses get their own WhatsApp number, isolated menu/orders, and an owner dashboard. Customers order via chat, owners manage from the web. Built with Next.js, TiDB, Prisma, Twilio, Razorpay, JWT auth, and a pure-function bot FSM.
 
----
+**[CrowdTracker](https://crowd-tracker.com)** — Live travel-planning platform helping users choose when to visit attractions based on real-time crowd signals. Grew from 60–70 → 400+ daily users organically. Solo-built and maintained. Next.js + MySQL + GCP.
 
-## 🧪 Current Projects
+**[WordPress Automation Pipeline](https://github.com/rdeepak-711/automation)** — Bash + Python + WP-CLI + Claude pipeline that scaled site production from 5 → 30 sites/month (1,200–1,800 pages/month). Reduced per-site build time from days to a few hours.
 
-- 🔹 **Attraction Crowd Calendar** (Client): Full-stack application built in FastAPI + React + MongoDB, with dynamic content control and image upload preview.
-- 🔹 **LangChain RAG Demo**: Chat with your Resume / Attraction Calendar using ChatGPT API + LangChain + ChromaDB.
-- 🔹 **Client Invoice Manager**: Dockerized full-stack billing app with FastAPI, JWT auth, error-handling, and concurrency optimization.
-- 🔹 **Notes App**: React + FastAPI + MongoDB with session handling, security policies, and advanced query optimizations.
+**[SmartBill](https://github.com/rdeepak-711/smartbill)** — Full-stack invoicing platform with JWT-based RBAC (billing / admin / viewer roles), transactional validation, and a Dockerized React + FastAPI + MongoDB stack.
 
 ---
 
-## 📚 Learning & Growth
+## Stack
 
-| Focus Area | Tools/Topics |
-|------------|--------------|
-| **AI/ML** | LLMs, RAG, LangChain, CrewAI, Vector DBs |
-| **DevOps** | Docker (Python in Containers), AWS (Solution Architect - in progress) |
-| **System Design** | HelloInterview Playlist |
-| **Competitive Coding** | Solving 5 problems/day (Java & Python) on LeetCode/NeetCode |
-| **Production-Level Engineering** | Building secure, scalable APIs and apps with real-time data |
-
----
-
-## 📈 Let's Connect
-
-- 🌐 [Portfolio](https://deepakr-711.netlify.app/)
-- 💼 [LinkedIn](https://linkedin.com/in/rdeepak/)
-- ⌨️ [LeetCode](https://leetcode.com/u/DeepakR711/)
-- 💻 [GitHub Projects](https://github.com/rdeepak-711)
-- 🧠 [Kaggle](https://www.kaggle.com/deepakacez)
+**Languages:** Python, JavaScript/TypeScript, Bash, Java
+**Frontend:** React.js, Next.js (App Router), HTML/CSS
+**Backend:** FastAPI, Next.js API routes, REST APIs, Celery
+**Databases:** MySQL, TiDB (MySQL-compatible), MongoDB
+**Cloud & DevOps:** GCP, Docker, Google Cloud Build (CI/CD), Vercel
+**Auth & Security:** JWT, RBAC, httpOnly cookies, multi-tenant data isolation
+**Async:** Redis, Celery Workers, background jobs
+**Integrations:** Twilio (WhatsApp), Razorpay (payments), OpenRouter (AI)
+**Testing:** Vitest, Playwright E2E, pytest
 
 ---
 
-> “I’m not just learning AI. I’m building it.”
+## Currently
 
-If you're looking for someone who codes smart, thinks fast, and builds real — I'm that engineer.
+Building Zesto — WhatsApp-native ordering for local businesses.
+Working at Firestorm Internet as Software Engineer II (Chennai).
 
+---
+
+## Let's Connect
+
+- [LinkedIn](https://www.linkedin.com/in/rdeepak/)
+- [Portfolio](https://deepakr-711.netlify.app/)
+- deepakrameshh@gmail.com
