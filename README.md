@@ -4,7 +4,7 @@
 
 I build and run production AI agents and automation end to end, and I treat LLM output as untrusted by default: schema validation, retries, human gates. I ship only code I've read and tested.
 
-[Portfolio](https://portfolio-jade-seven-64.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rdeepak/) · deepakrameshh@gmail.com
+[Portfolio](https://rdeepak.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rdeepak/) · deepakrameshh@gmail.com
 
 ---
 
