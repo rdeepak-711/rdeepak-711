@@ -1,39 +1,34 @@
-# Deepak Ramesh
+# Deepak R
 
-**AI Engineer · LLM Pipelines & Automation** — Chennai, India · Remote
+**AI Automation Engineer** · Chennai, open to Bangalore and remote
 
-I build and run production AI agents and automation end to end, and I treat LLM output as untrusted by default: schema validation, retries, human gates. I ship only code I've read and tested.
+I take slow, manual work and turn it into AI pipelines that are checked before anything ships. About three years in: enterprise automation at UiPath, then LLM pipelines at Firestorm Internet.
 
 [Portfolio](https://rdeepak.vercel.app) · [LinkedIn](https://www.linkedin.com/in/rdeepak/) · deepakrameshh@gmail.com
 
 ---
 
-## What I've built
+## Work
 
-**[Outbuiltit](https://outbuiltit.com)** — a live multi-tenant WhatsApp SaaS for salons & spas. Bookings, enquiries, and payments entirely over WhatsApp. Tenant isolation on TiDB, a pure-function FSM bot (8 states) with a Gemini info-bot, Razorpay + HMAC-verified webhooks, a Next.js dashboard, 79 Vitest tests. Built solo, onboarding paying tenants.
-`Next.js · TiDB · Twilio · Razorpay · Gemini · Prisma`
+**Firestorm Internet · Software Engineer · Jul 2025 to now**
+- Built the AI content pipeline behind 80+ of the company's travel sites. Per-site build time fell from 4–10 days to a few hours. Separate LLM stages with Python checks between them, and a human gate on image selection, where the model was least reliable.
+- Each model stage runs locked down (no network, shell or file discovery), enforced by a 57-assertion test; one stage's cost fell from $5.94 to $4.25 a run.
+- Sole developer of [CrowdTracker](https://crowd-tracker.com) (Next.js): 108,043 users and 163,804 page views, 1 Jun to 27 Oct 2026 (GA4).
 
-**Multi-agent content pipeline @ Firestorm** — a Celery + Redis pipeline with separate Claude agents for content and HTML/template generation. Scaled WordPress site production **5 → 32 sites in 4 weeks** and drove ₹1L+ in affiliate commission in month one. Structured-output validation, retries with exponential backoff, dead-letter queues, and a deliberate human gate where AI is least reliable.
-[`automation`](https://github.com/rdeepak-711/automation) · `Python · Bash · WP-CLI · Claude`
+**UiPath · Associate RPA Developer · Feb 2023 to Nov 2024**
+- Built the automations around a Communications Mining email classifier routing 10K+ emails a month from 200+ sources into SAP and ServiceNow.
+- Led most client delivery calls.
 
-**[CrowdTracker](https://crowd-tracker.com)** — a live travel-planning platform that tells you when to visit attractions based on crowd-density signals. Migrated React + PHP → Next.js; grew daily organic users 60 → 400+, zero paid acquisition. Solo-built.
-`Next.js · MySQL · GCP`
+## Projects
 
-**ML email classification @ UiPath** — trained and deployed a Communications-Mining system routing 10K+ emails/month across 200+ sources at 85–90% accuracy; bridged outputs to SAP/ServiceNow and lifted workflow throughput by 70%.
+**[escalation-gate](https://github.com/rdeepak-711/escalation-gate)** · Python, PostgreSQL, MCP · [live](https://gate.outbuiltit.com)
+Give it a GitHub issue: it finds the root cause and the open pull request that fixes it, and checks every code citation against the source. The model is used in 2 of 6 stages; the rest check or narrow its work. On HackerRank's hiring-agent it found an unreported bug, filed as issue #479 with fix PR #480 (both still open).
 
----
+**[LifeDots](https://github.com/rdeepak-711/lifedots-extension)** · Chrome extension
+Counts real minutes on the sites you pick for one habit. No network requests; data stays in the browser.
 
-## Stack
+## How I work
 
-**LLM & AI** — Claude · OpenAI · Gemini · multi-agent pipelines · structured-output validation · Claude Code
-**Automation & Async** — Celery · Redis · retries/backoff · dead-letter queues · UiPath Studio · Communications Mining
-**Backend** — Python · TypeScript · JavaScript · Bash · Java · FastAPI · REST · WP-CLI · Prisma
-**Data** — MySQL · TiDB · MongoDB · PostgreSQL
-**Cloud / DevOps / Frontend** — GCP · Vercel · Docker · Cloud Build (CI/CD) · React · Next.js (App Router)
-**Integrations / Testing** — Twilio · Razorpay · OpenRouter · pytest · Vitest
+I write the spec and the tests; AI coding tools write most of the code inside that harness; I read and check the result before it ships. I'm building backend and AI-system depth by hand now: an LLM quote desk in Python, with evals.
 
----
-
-## Now
-
-Software Engineer II @ **Firestorm Internet** (Chennai). Going deeper on agents, tool use, and the eval pipelines that keep them honest. Open to remote AI-engineering roles — [reach me](mailto:deepakrameshh@gmail.com).
+**Stack:** Python · JavaScript · Next.js · FastAPI · PostgreSQL · MySQL · Claude and OpenAI APIs · MCP · Docker · GCP · Vercel · pytest
